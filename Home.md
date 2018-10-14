@@ -1,1 +1,1 @@
-[subsystem](https://github.com/BB86818BB/MRY/wiki/subsystem)# Welcome to the MRY wiki!
+[# Welcome to the MRY wiki!](https://github.com/BB86818BB/MRY/wiki/subsystem)
