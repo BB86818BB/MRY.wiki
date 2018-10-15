@@ -4,6 +4,8 @@
 
 ### 功能图片
 
+![复诊待处理记录](https://github.com/BB86818BB/MRY/blob/master/%E5%92%A8%E8%AF%A2%E5%B8%88--%E5%A4%8D%E8%AF%8A%E5%BE%85%E5%A4%84%E7%90%86%E8%AE%B0%E5%BD%95.png)
+
 ### API信息
 
 #### url:
