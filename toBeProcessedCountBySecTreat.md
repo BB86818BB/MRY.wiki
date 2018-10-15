@@ -9,7 +9,7 @@
 ### API信息
 
 #### URI  http://127.0.0.1:8888/bims/m/secTreatReports/s/count
-#### GET
+#### `GET`
 
 ### 返回JSON
 {
