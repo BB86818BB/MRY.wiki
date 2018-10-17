@@ -1,0 +1,63 @@
+##  查询指定加盟店的指定的活动参加过的人员
+
+
+### 接口描述 
+
+
+
+### 接口URL
+http://127.0.0.1:5841/bims/m/activitys/acpeoples/{orgId}/{activityId}
+
+### 数据参数
+
+```json
+{
+		"orgId": 1,
+		"activityId": "1"
+		
+	}
+```
+
+|字段        | 区分 | 类型  | 说明|
+|:-- | :-- | :-- | :--|
+|orgId     | 必选| 字符串  | 加盟店id|    
+|activityId     | 必选| 字符串  | 活动id|    
+
+
+### 返回成功参数
+
+```json
+{
+	"status": "success",
+	"data": [{
+		"id": 1,
+		"no": "999",
+		"type": null,
+		"name": "www",
+		"serviceName": "鸿宾极光",
+		"organizationName": null,
+		"gender": "MALE",
+		"cardStatus": null,
+		"year": null,
+		"activityId": null,
+		"activityName": "大连活动2",
+		"checker": null,
+		"checkState": null,
+		"refuseReason": null,
+		"checkTime": null,
+		"signInState": null,
+		"signInTime": null
+	}]
+}
+```
+
+### 返回参数
+|字段        | 类型  | 说明|
+|:-- | :--  | :--|  
+|no     | 字符串  | 卡号|      
+|name     | 字符串  | 姓名|    
+|gender     | 字符串  | 性别|    
+|cardStatus     | 字符串  | 卡状态|    
+ 
+
+
