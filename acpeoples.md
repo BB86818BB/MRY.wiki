@@ -6,7 +6,10 @@
 ![复诊待处理记录](https://github.com/BB86818BB/MRY/blob/master/%E5%8A%A0%E7%9B%9F%E5%BA%97%E6%8C%87%E5%AE%9A%E6%B4%BB%E5%8A%A8%E5%8F%82%E5%8A%A0%E4%BA%BA.png)
 
 ### 接口URL
-http://127.0.0.1:5841/bims/m/activitys/acpeoples/{orgId}/{activityId}
+http://127.0.0.1:5841/bims/m/activitys/acpeoples/{orgId}/{activityId}      如果是type0 活动
+http://127.0.0.1:5841/bims/m/activitys/treatPeoples/{orgId}/{activityId}     如果是type1 首诊
+http://127.0.0.1:5841/bims/m/activitys/sectreatPeoples/{orgId}/{activityId}   如果是type2 复诊
+
 
 ### 数据参数
 
