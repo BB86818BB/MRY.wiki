@@ -35,8 +35,11 @@
             "address": "大连",
             "content": "大声道撒多撒大所撒多",
             "peoples": 1,
-            "activityId": 1,
-            "orgId": 1
+           "activityId": 1,
+            "orgId": 1,
+            "orgName": "鸿宾极光",
+            "orgAdress": null,
+            "orgDescription": null
         }
     ],
     "pageable": {
@@ -61,3 +64,6 @@
 | start      | 活动开始时间 | 字符  |       |
 | content      | 活动详情 | 字符  |       |
 | peoples      | 活动人数 | 字符  |       |
+| orgName      | 加盟店名称 | 字符  |   为了页面头显示取list（0）就可以了    |
+| orgAdress      | 加盟店地址 | 字符  |       |
+| orgDescription      | 加盟店简介 | 字符  |       |
