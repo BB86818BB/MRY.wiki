@@ -10,7 +10,7 @@ http://127.0.0.1:5841/bims/m/activitys/acpeoples/{orgId}/{activityId}      如�
 http://127.0.0.1:5841/bims/m/activitys/treatPeoples/{orgId}/{activityId}     如果是type1 首诊
 http://127.0.0.1:5841/bims/m/activitys/sectreatPeoples/{orgId}/{activityId}   如果是type2 复诊
 
-
+### get
 ### 数据参数
 
 ```json
