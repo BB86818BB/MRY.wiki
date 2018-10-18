@@ -6,7 +6,7 @@
 
 ### API信息
 
-#### URL:`/bims/m/systemMessages/s?page=0&size=10&sort=id,desc&s_userId=3`
+#### URL:`/bims/m/systemMessages/s?page=0&size=10&sort=id,desc&s_userId=?`
 #### method:`POST`
 
 ### req
