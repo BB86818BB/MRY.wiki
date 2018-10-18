@@ -11,7 +11,7 @@
 
 ### req
 ```
-s_userId是登陆后返回的的id
+s_userId：登陆后返回的的id（必填）
 ```
 ### resp
 ```
