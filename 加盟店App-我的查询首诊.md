@@ -1,1 +1,1 @@
-加盟店App-查询我的活动首诊复诊.png
+![](https://github.com/BB86818BB/MRY/blob/master/%E5%8A%A0%E7%9B%9F%E5%BA%97App-%E6%9F%A5%E8%AF%A2%E6%88%91%E7%9A%84%E6%B4%BB%E5%8A%A8%E9%A6%96%E8%AF%8A%E5%A4%8D%E8%AF%8A.png)
