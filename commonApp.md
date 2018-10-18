@@ -6,8 +6,8 @@
 
 ### API信息
 
-#### `/m/login`
-#### `POST`
+#### URL:`/m/login`
+#### method:`POST`
 
 ### req
 ```
@@ -20,7 +20,7 @@
 			"osVersion":"1" //操作系统版本（必填）
 		}
 ```
-### 返回JSON
+### resp
 ```
 {
     "data": {
