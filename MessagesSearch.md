@@ -6,12 +6,15 @@
 
 ### API信息
 
-#### URL:`/bims/m/systemMessages/s?s_userId=?`
+#### URL:`/bims/m/systemMessages/s?page=0&size=10&sort=id,desc&s_userId=3`
 #### method:`POST`
 
 ### req
 ```
 s_userId：登陆后返回的的id（必填）
+page: 0 第几页（必填）
+size:10 每页显示条数（必填）
+sort：id,desc 默认排序规则（必填）
 ```
 ### resp
 ```
