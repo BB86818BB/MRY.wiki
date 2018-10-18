@@ -1,0 +1,44 @@
+
+***
+### 功能描述
+
+登陆APP后首先刷新消息接口，有未读消息强制弹出，阅读后才能进入首页
+
+### API信息
+
+#### URL:`/bims/m/systemMessages/s?s_userId=?`
+#### method:`POST`
+
+### req
+```
+ 
+### resp
+```
+{
+    "status": "success",
+    "data": [
+        {
+            "id": 2,  //主键id
+            "clientUserName": "123123", //
+            "title": "test123123",  //标题
+            "content": "afadfafadfadfadfadfa", //内容
+            "flag": true,  //已读标识true已读/false未读
+            "messageType": null,
+            "organizationName": "服务商1",  //组织名称
+            "sendDate": 1539761465000,  //发送时间
+            "sendUser": "平台超级管理员"  //发送人
+        }
+    ],
+    "pageable": {
+        "totalElements": 1,
+        "numberOfElements": 1,
+        "totalPages": 1,
+        "number": 0,
+        "first": true,
+        "last": true,
+        "size": 20,
+        "fromNumber": 1,
+        "toNumber": 1
+    }
+}
+```
