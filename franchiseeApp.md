@@ -3,6 +3,8 @@
 * ### [加盟店-活动详情](https://github.com/BB86818BB/MRY/wiki/%E5%8A%A0%E7%9B%9F%E5%BA%97-%E6%B4%BB%E5%8A%A8%E8%AF%A6%E6%83%85)
 * ### [加盟店-活动选择会员卡（xjw）](https://github.com/BB86818BB/MRY/wiki/%E5%8A%A0%E7%9B%9F%E5%BA%97-%E6%B4%BB%E5%8A%A8%E9%80%89%E6%8B%A9%E4%BC%9A%E5%91%98%E5%8D%A1)
 * ### [加盟店-活动报名](https://github.com/BB86818BB/MRY/wiki/%E5%8A%A0%E7%9B%9F%E5%BA%97-%E6%B4%BB%E5%8A%A8%E6%8A%A5%E5%90%8D)
+* ### [加盟店-活动报名移除](https://github.com/BB86818BB/MRY/wiki/%E5%8A%A0%E7%9B%9F%E5%BA%97-%E6%B4%BB%E5%8A%A8%E6%8A%A5%E5%90%8D%E7%A7%BB%E9%99%A4)
+
 ### 首诊
 * ### [加盟店-首诊查询列表](https://github.com/BB86818BB/MRY/wiki/%E5%8A%A0%E7%9B%9F%E5%BA%97-%E9%A6%96%E8%AF%8A%E6%9F%A5%E8%AF%A2%E5%88%97%E8%A1%A8)
 * ### [加盟店-首诊详情](https://github.com/BB86818BB/MRY/wiki/%E5%8A%A0%E7%9B%9F%E5%BA%97-%E9%A6%96%E8%AF%8A%E8%AF%A6%E6%83%85)
