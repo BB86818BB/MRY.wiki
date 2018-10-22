@@ -4,4 +4,4 @@
 * ### [活动查询-查询该加盟店下参加的人员列表](https://github.com/BB86818BB/MRY/wiki/acpeoples)
 * ### [新增服务商](https://github.com/BB86818BB/MRY/wiki/createService)
 * ### [新增加盟店](https://github.com/BB86818BB/MRY/wiki/createStore)
-* ### [加盟商查询](https://github.com/BB86818BB/MRY/wiki/storeSearch)
+* ### [首页统计功能](https://github.com/BB86818BB/MRY/wiki/sytj)
