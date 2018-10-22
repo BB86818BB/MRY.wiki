@@ -3,3 +3,4 @@
 ### [3、消息查询](https://github.com/BB86818BB/MRY/wiki/messagesSearch)
 ### [4、阅读消息](https://github.com/BB86818BB/MRY/wiki/messagesRead)
 ### [5、问题反馈](https://github.com/BB86818BB/MRY/wiki/issueRecord)
+### [6、退出](https://github.com/BB86818BB/MRY/wiki/logout)
