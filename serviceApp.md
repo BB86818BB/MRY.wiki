@@ -5,6 +5,4 @@
 * ### [新增服务商](https://github.com/BB86818BB/MRY/wiki/createService)
 * ### [新增加盟店](https://github.com/BB86818BB/MRY/wiki/createStore)
 
-* ### [新增加盟店](https://github.com/BB86818BB/MRY/wiki/createStore)
-* ### [新增加盟店](https://github.com/BB86818BB/MRY/wiki/createStore)
-* ### [新增加盟店](https://github.com/BB86818BB/MRY/wiki/createStore)
+* ### [首页图表](https://github.com/BB86818BB/MRY/wiki/views) 
