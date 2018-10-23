@@ -1,1 +1,58 @@
-![](https://github.com/BB86818BB/MRY/blob/master/%E5%8A%A0%E7%9B%9F%E5%BA%97App-%E6%9F%A5%E8%AF%A2%E6%88%91%E7%9A%84%E6%B4%BB%E5%8A%A8%E9%A6%96%E8%AF%8A%E5%A4%8D%E8%AF%8A.png)
+### 功能描述
+
+
+### 功能图片
+
+![我的查询复诊信息](https://github.com/BB86818BB/MRY/blob/master/%E5%8A%A0%E7%9B%9F%E5%BA%97App-%E6%9F%A5%E8%AF%A2%E6%88%91%E7%9A%84%E6%B4%BB%E5%8A%A8%E9%A6%96%E8%AF%8A%E5%A4%8D%E8%AF%8A.png)
+
+### API信息
+
+#### `http://127.0.0.1:5841/bims/m/secTreatReports/s/organization/bySecTreat`
+ 
+### `post`
+
+### 返回JSON
+
+### 返回成功参数
+
+```json
+{
+    "status":"success",
+    "data":[
+        {
+            "id":3,
+            "title":"首诊会",
+            "content":"大叔大婶大所",
+            "start":1537194994000,
+            "end":1537194994000,
+            "appointmentTime":1537194994000,
+            "address":"大连",
+            "peopleNum":111
+        }
+    ],
+    "pageable":{
+        "totalElements":1,
+        "numberOfElements":1,
+        "totalPages":1,
+        "number":0,
+        "first":true,
+        "last":true,
+        "size":20,
+        "toNumber":1,
+        "fromNumber":1
+    }
+}
+```
+
+### 返回参数
+|字段        | 类型  | 说明|
+|:-- | :--  | :--|
+|id     | 字符串  | |    
+|title     | 字符串  | 名称|    
+|content     | 字符串  | 简介|    
+|start     | 字符串  | 开始时间|     
+|appointmentTime     | 字符串  | 开始预约时间|    
+|address     | 字符串  | 地址|    
+|peopleNum     | 字符串  | 报名人数|    
+
+
