@@ -8,7 +8,7 @@
 ![服务商首页图表](https://github.com/BB86818BB/MRY/blob/master/%E6%9C%8D%E5%8A%A1%E5%95%86--%E9%A6%96%E9%A1%B5.png)
 
 ### API信息
-#### `http://127.0.0.1:8888/bims//m/memberCards/searchHomePageData` 
+#### `http://127.0.0.1:8888/bims//m/memberCards/searchHomePageData?page=0&size=10` 
 
 #### `POST`
 
@@ -27,6 +27,8 @@
 | --------  | -----: | ----: | :----: |
 | s_start   | 开始时间  | 时间戳  |       |
 | s_end     | 结束时间  | 时间戳  |       |
+| page      | 当前是第几页    | 数值   |       |
+| size      | 每页显示多少条  | 数值   |       |
 
 当日数据开始时间和结束时间分别取当天的0:0:0--23:59:59
 
