@@ -6,13 +6,14 @@
 
 ### API信息
 
-#### URL:`/bims/m/memberCards/s?s_orgId=3&s_dispatchType=true`   
+#### URL:`/bims/m/memberCards/s?s_orgId=3&s_dispatchType=true&s_type=1688`   
 #### method:`POST`
 
 ### req
 ```
 s_orgId:加盟店id
 s_dispatchType: 分配状态（true已分配，false未分配）
+s_type: 会员卡类型
 ```
 ### resp
 ```
