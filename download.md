@@ -7,7 +7,7 @@
 ### API信息
 
 #### URL:`/filestorage/download/{id}?type=original`
-#### method:`POST`
+#### method:`GET`
 
 ### req
 ```
