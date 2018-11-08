@@ -7,3 +7,4 @@
 ### [7、修改密码](https://github.com/BB86818BB/MRY/wiki/changepassword)
 ### [8、上传附件](https://github.com/BB86818BB/MRY/wiki/upload)
 ### [9、下载附件](https://github.com/BB86818BB/MRY/wiki/download)
+### [10、会员卡类型](https://github.com/BB86818BB/MRY/wiki/card)
