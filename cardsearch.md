@@ -11,7 +11,7 @@
 
 ### req
 ```
-s_orgId:加盟店id
+s_orgId:登陆后返回的orgid
 s_dispatchType: 分配状态（true已分配，false未分配）
 s_type: 会员卡类型
 ```
