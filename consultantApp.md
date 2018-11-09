@@ -1,2 +1,2 @@
 ### [活动、首诊、复诊待处理记录汇总](https://github.com/BB86818BB/MRY/wiki/toBeProcessedCountBySecTreat)
-### [活动、首诊、复诊活动列表](https://github.com/BB86818BB/MRY/wiki/toBeProcessedCountBySecTreat)
+### [活动、首诊、复诊活动列表](https://github.com/BB86818BB/MRY/wiki/%E6%B4%BB%E5%8A%A8%E3%80%81%E9%A6%96%E8%AF%8A%E3%80%81%E5%A4%8D%E8%AF%8A%E6%B4%BB%E5%8A%A8%E5%88%97%E8%A1%A8%E6%9F%A5%E8%AF%A2)
