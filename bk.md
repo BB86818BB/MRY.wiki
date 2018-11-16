@@ -6,12 +6,13 @@
 
 ### API信息
 
-#### URL:`/bims/m/memberCards/{id}/registry`    id:会员卡id
+#### URL:`/bims/m/memberCards/registry`    
 #### method:`PUT`
 
 ### req
 ```
 {
+        "no":"卡号",//（必填） 
 	"name":"第一个会员",  //会员姓名 (必填)
 	"age":32,   //年龄(必填)
 	"gender":"FEMALE",   //性别：男MALE, 女FEMALE, 未知UNKNOWN;(必填)
