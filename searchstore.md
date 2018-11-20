@@ -6,7 +6,7 @@
 
 ### API信息
 
-#### URL:/bims/m/organizations/{id}/children/page?sort=id,desc&page=0&size=10
+#### URL:/bims/m/organizations/{id}/children/page?s_name=宏斌激光&sort=id,desc&page=0&size=10
 #### method:`GET`
 
 ### req
@@ -15,6 +15,7 @@ id: 登陆后返回的orgids中的值（目前返回的orgids只会有一个，�
 page: 0 第几页（必填）
 size:10 每页显示条数（必填）
 sort：id,desc 默认排序规则（必填）
+s_name: //服务商名称
 ```
 ### resp
 ```
