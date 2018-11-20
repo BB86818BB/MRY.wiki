@@ -6,7 +6,7 @@
 
 ### API信息
 
-#### URL:`/bims/w/aboutMyselfs/s`
+#### URL:`/bims/m/aboutMyselfs/s`
 #### method:`GET`
 
 ### req
