@@ -30,6 +30,7 @@
 * ### [加盟店-教育培训查询查看详情](https://github.com/BB86818BB/MRY/wiki/%E5%8A%A0%E7%9B%9F%E5%BA%97-%E6%95%99%E8%82%B2%E5%9F%B9%E8%AE%AD%E8%AF%A6%E6%83%85)
 * ### [加盟店-教育培训报名](https://github.com/BB86818BB/MRY/wiki/%E5%8A%A0%E7%9B%9F%E5%BA%97-%E6%95%99%E8%82%B2%E5%9F%B9%E8%AE%AD%E6%8A%A5%E5%90%8D)
 ### 我的
+* ### [加盟店App-查询我的活动](https://github.com/BB86818BB/MRY/wiki/%E4%BF%AE%E6%94%B9%E5%BD%93%E5%89%8D%E5%8A%A0%E7%9B%9F%E5%BA%97%E4%BF%A1%E6%81%AF) 
 * ### [加盟店App-查询我的活动](https://github.com/BB86818BB/MRY/wiki/%E5%8A%A0%E7%9B%9F%E5%BA%97App-%E6%88%91%E7%9A%84%E6%9F%A5%E8%AF%A2%E6%B4%BB%E5%8A%A8) 
 * ### [加盟店App-查询我的首诊](https://github.com/BB86818BB/MRY/wiki/%E5%8A%A0%E7%9B%9F%E5%BA%97App-%E6%88%91%E7%9A%84%E6%9F%A5%E8%AF%A2%E9%A6%96%E8%AF%8A) 
 * ### [加盟店App-查询我的复诊](https://github.com/BB86818BB/MRY/wiki/%E5%8A%A0%E7%9B%9F%E5%BA%97App-%E6%88%91%E7%9A%84%E6%9F%A5%E8%AF%A2%E5%A4%8D%E8%AF%8A.)
