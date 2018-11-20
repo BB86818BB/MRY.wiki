@@ -15,7 +15,7 @@ id: 登陆后返回的orgids中的值（目前返回的orgids只会有一个，�
 page: 0 第几页（必填）
 size:10 每页显示条数（必填）
 sort：id,desc 默认排序规则（必填）
-s_name: //服务商名称
+s_name: //加盟商名称
 ```
 ### resp
 ```
