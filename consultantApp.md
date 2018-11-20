@@ -3,3 +3,4 @@
 ### [活动、首诊、复诊查询参加该活动的加盟店列表](https://github.com/BB86818BB/MRY/wiki/%E5%92%A8%E8%AF%A2%E5%B8%88%E6%9F%A5%E8%AF%A2%E5%8F%82%E5%8A%A0%E8%AF%A5%E6%B4%BB%E5%8A%A8%E7%9A%84%E5%8A%A0%E7%9B%9F%E5%BA%97%E5%88%97%E8%A1%A8)
 ### [活动、首诊、复诊查询该加盟店里的待审核的人列表](https://github.com/BB86818BB/MRY/wiki/%E5%92%A8%E8%AF%A2%E5%B8%88%E6%9F%A5%E8%AF%A2%E8%AF%A5%E5%8A%A0%E7%9B%9F%E5%BA%97%E9%87%8C%E7%9A%84%E5%BE%85%E5%AE%A1%E6%A0%B8%E7%9A%84%E4%BA%BA)
 ### [更换设计师](https://github.com/BB86818BB/MRY/wiki/%E5%92%A8%E8%AF%A2%E5%B8%88-%E6%9B%B4%E6%8D%A2%E8%AE%BE%E8%AE%A1%E5%B8%88%E5%88%97%E8%A1%A8)
+### [更换详情](https://github.com/BB86818BB/MRY/wiki/%E5%92%A8%E8%AF%A2%E5%B8%88--%E6%9B%B4%E6%8D%A2%E8%AF%A6%E6%83%85)
