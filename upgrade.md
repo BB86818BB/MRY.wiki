@@ -8,11 +8,11 @@
 
 ```json
 {
-	"name": "升级的服务商", 
-	"address": "test地址111111",
-	"leader": "ct2123",
-	"telephone": "13100001111" ,
-	"introduction":"introductionintroductionintroductionintrodu"
+	"name": "升级的服务商",    名称
+	"address": "test地址111111",  //地址
+	"leader": "ct2123",     //负责人
+	"telephone": "13100001111" ,    //电话
+	"introduction":"introductionintroductionintroductionintrodu"   //简介
 }
 ```
 
