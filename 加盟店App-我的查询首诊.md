@@ -9,7 +9,7 @@
 
 ### API信息
 
-#### `http://127.0.0.1:5841/bims/m/secTreatReports/s/organization/byTreat`
+#### `http://127.0.0.1:5841/bims/m/treatReports/s/organization/byTreat`
  
 ### `post`
 
