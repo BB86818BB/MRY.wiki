@@ -34,7 +34,7 @@
 * ### [加盟店App-查询我的活动](https://github.com/BB86818BB/MRY/wiki/%E5%8A%A0%E7%9B%9F%E5%BA%97App-%E6%88%91%E7%9A%84%E6%9F%A5%E8%AF%A2%E6%B4%BB%E5%8A%A8) 
 * ### [加盟店App-查询我的首诊](https://github.com/BB86818BB/MRY/wiki/%E5%8A%A0%E7%9B%9F%E5%BA%97App-%E6%88%91%E7%9A%84%E6%9F%A5%E8%AF%A2%E9%A6%96%E8%AF%8A) 
 * ### [加盟店App-查询我的复诊](https://github.com/BB86818BB/MRY/wiki/%E5%8A%A0%E7%9B%9F%E5%BA%97App-%E6%88%91%E7%9A%84%E6%9F%A5%E8%AF%A2%E5%A4%8D%E8%AF%8A.)
-* ### [加盟店-我的查询更换设计师列表](https://github.com/BB86818BB/MRY/wiki/%E5%8A%A0%E7%9B%9F%E5%BA%97-%E6%88%91%E7%9A%84%E6%9F%A5%E8%AF%A2%E6%9B%B4%E6%8D%A2%E8%AE%BE%E8%AE%A1%E5%B8%88%E5%88%97%E8%A1%A8)
-* ### [加盟店-我的更换设计师详情](https://github.com/BB86818BB/MRY/wiki/%E5%8A%A0%E7%9B%9F%E5%BA%97-%E6%88%91%E7%9A%84%E6%9B%B4%E6%8D%A2%E8%AE%BE%E8%AE%A1%E5%B8%88%E8%AF%A6%E6%83%85)
+* ### [加盟店-我的查询更换设计师列表](https://github.com/BB86818BB/MRY/wiki/%E5%8A%A0%E7%9B%9F%E5%BA%97-%E6%9B%B4%E6%8D%A2%E8%AE%BE%E8%AE%A1%E5%B8%88%E5%88%97%E8%A1%A8)
+* ### [加盟店-我的更换设计师详情](https://github.com/BB86818BB/MRY/wiki/%E5%8A%A0%E7%9B%9F%E5%BA%97-%E6%9B%B4%E6%8D%A2%E8%AF%A6%E6%83%85)
 ### 升级服务商（xjw）
 * ### [升级服务商](https://github.com/BB86818BB/MRY/wiki/upgrade)
