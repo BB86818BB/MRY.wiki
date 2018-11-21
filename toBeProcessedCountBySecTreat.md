@@ -10,7 +10,7 @@
 
 ### API信息
 #### `http://127.0.0.1:8888/bims/m/activitys/s/count`     活动
-#### `http://127.0.0.1:8888/bims/m/treats/s/count`     首诊
+#### `http://127.0.0.1:8888/bims/m/treatReports/s/count`     首诊
 #### `http://127.0.0.1:8888/bims/m/secTreatReports/s/count`   复诊
 #### `GET`
 
