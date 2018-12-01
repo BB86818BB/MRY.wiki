@@ -8,7 +8,7 @@
 ![服务商首页图表](https://github.com/BB86818BB/MRY/blob/master/%E6%9C%8D%E5%8A%A1%E5%95%86--%E9%A6%96%E9%A1%B5.png)
 
 ### API信息
-#### `http://127.0.0.1:8888/bims//m/memberCards/searchHomePageData?page=0&size=10` 
+#### `http://127.0.0.1:8888/bims/m/memberCards/searchHomePageData?page=0&size=10` 
 
 #### `POST`
 
