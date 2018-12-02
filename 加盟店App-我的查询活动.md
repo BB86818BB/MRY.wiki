@@ -12,7 +12,19 @@
 #### `http://127.0.0.1:5841/bims/m/activitys/s/organization/byActivity`
  
 ### `post`
+### 数据参数  放在url上
 
+```json
+{ 
+ "s_typeId":1,
+  "s_isClose" :false
+}
+```
+
+|字段        | 区分 | 类型  | 说明|
+|:-- | :-- | :-- | :--|
+|typeId     | 必选| 字符串  | 活动类型id|    
+|isClose     | 必选| 字符串  | 是否结束|   
 ### 返回JSON
 
 ```
