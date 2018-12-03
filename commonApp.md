@@ -9,3 +9,4 @@
 ### [9、下载附件](https://github.com/BB86818BB/MRY/wiki/download)
 ### [10、会员卡类型](https://github.com/BB86818BB/MRY/wiki/card)
 ### [11、关于我们](https://github.com/BB86818BB/MRY/wiki/aboutmyself)
+### [12、app版本管理](https://github.com/BB86818BB/MRY/wiki/appversion)
