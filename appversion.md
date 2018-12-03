@@ -11,7 +11,7 @@
 
 ### req
 ```
- flag：ios:true,安卓：false
+ flag：ios传true,安卓传false
 ```
 ### resp
 ```
