@@ -32,7 +32,10 @@
             "end":1537194994000,
             "appointmentTime":1537194994000,
             "address":"大连",
-            "peopleNum":111
+            "peopleNum":111,
+             "designerName":"新增的设计师名称",
+             "time":"新增的预约就诊时间",
+              "checkState":"新增的审核状态"
         }
     ],
     "pageable":{
@@ -59,5 +62,7 @@
 |appointmentTime     | 字符串  | 开始预约时间|    
 |address     | 字符串  | 地址|    
 |peopleNum     | 字符串  | 报名人数|    
-
+|designerName      | 设计师名称  |字符串 |  新增
+|time     | 预约就诊时间  | 字符串 |  新增    
+|checkState      | 审核状态  |字符串 | 新增     
 
